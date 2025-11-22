@@ -14,41 +14,46 @@ El propósito de este documento es identificar y especificar de forma detallada,
 
 ## 1.2 Convenciones del documento
 
-<html>
-<body>
-<!--StartFragment--><p data-start="187" data-end="433">Nombre del Proyecto: Plataforma de Inscripción a Cursos Universitarios<br data-start="257" data-end="260">
-Versión: 1.0<br data-start="272" data-end="275">
-Fecha: No definida<br data-start="293" data-end="296">
-Elaborado por: Desarrolladores Python, Visual Studio Code<br data-start="353" data-end="356">
-Aprobado por: Dirección Académica de la Universidad Cooperativa de Colombia</p>
-<p data-start="435" data-end="788"><strong data-start="435" data-end="447">Resumen:</strong><br data-start="447" data-end="450">
-La Plataforma de Inscripción a Cursos Universitarios gestionará el registro académico en línea, permitiendo que los estudiantes seleccionen cursos, consulten horarios, verifiquen cupos y reciban confirmaciones automáticas. Los administradores podrán gestionar cursos, docentes, horarios, cupos y pagos en línea de los cursos de extensión.</p>
-<p data-start="790" data-end="1020"><strong data-start="790" data-end="811">Formato de texto:</strong><br data-start="811" data-end="814">
-• Fuente Arial<br data-start="828" data-end="831">
-• Tamaño 11pt, 14pt en negrilla para títulos<br data-start="875" data-end="878">
-• Negrilla para títulos, secciones y términos clave<br data-start="929" data-end="932">
-• Cursiva para ejemplos u observaciones<br data-start="971" data-end="974">
-• Texto monoespaciado para comandos o código</p>
-<p data-start="1022" data-end="1054"><strong data-start="1022" data-end="1052">Formato de requerimientos:</strong></p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Tipo | Formato | Ejemplo
--- | -- | --
-Requerimiento General | REQ-NNN | REQ-001
-Requerimiento Funcional | RF-NNN | RF-001
-Requerimiento No Funcional | RNF-NNN | RNF-001
+Nombre del Proyecto: Plataforma de Inscripción a Cursos Universitarios
+Versión: 1.0
+Fecha: No definida
+Elaborado por: Programadores de la Universidad
+Aprobado por: Dirección Académica de la Universidad Cooperativa de Colombia
 
-</div></div>
-<p data-start="1238" data-end="1606"><strong data-start="1238" data-end="1269">Convenciones del documento:</strong><br data-start="1269" data-end="1272">
-• Los requerimientos funcionales usan el prefijo <strong data-start="1321" data-end="1327">RF</strong><br data-start="1327" data-end="1330">
-• Los requerimientos no funcionales usan el prefijo <strong data-start="1382" data-end="1389">RNF</strong><br data-start="1389" data-end="1392">
-• Los nombres de módulos, menús o botones se presentan entre comillas<br data-start="1461" data-end="1464">
-• Las flechas → representan flujo o relación entre procesos<br data-start="1523" data-end="1526">
-• Los términos clave se mantienen en <strong data-start="1563" data-end="1575">negrilla</strong> para destacar su importancia</p>
-<p data-start="1608" data-end="1752"><strong data-start="1608" data-end="1636">Numeración y estructura:</strong><br data-start="1636" data-end="1639">
-• Secciones numeradas con el formato 1, 1.1, 1.1.1<br data-start="1689" data-end="1692">
-• Los requerimientos pueden presentarse en listas o tablas</p><!--EndFragment-->
-</body>
-</html>
+Resumen:
+La Plataforma de Inscripción a Cursos Universitarios gestionará el registro académico en línea, permitiendo que los estudiantes seleccionen cursos, consulten horarios, verifiquen cupos y reciban confirmaciones automáticas. Los administradores podrán gestionar cursos, docentes, horarios, cupos y pagos en línea de los cursos de extensión.
+
+Formato de texto:
+• Fuente Arial
+• Tamaño 11pt, 14pt en negrilla para títulos
+• Negrilla para títulos, secciones y términos clave
+• Cursiva para ejemplos u observaciones
+• Texto monoespaciado para comandos o código
+
+Formato de requerimientos (texto plano):
+
+Requerimiento General
+Formato: REQ-NNN
+Ejemplo: REQ-001
+
+Requerimiento Funcional
+Formato: RF-NNN
+Ejemplo: RF-001
+
+Requerimiento No Funcional
+Formato: RNF-NNN
+Ejemplo: RNF-001
+
+Convenciones del documento:
+• Los requerimientos funcionales usan el prefijo RF
+• Los requerimientos no funcionales usan el prefijo RNF
+• Los nombres de módulos, menús o botones se presentan entre comillas
+• Las flechas → representan flujo o relación entre procesos
+• Los términos clave se mantienen en negrilla para destacar su importancia
+
+Numeración y estructura:
+• Secciones numeradas con el formato 1, 1.1, 1.1.1
+• Los requerimientos pueden presentarse en listas o en texto descriptivo
 
 ## 1.3    Público objetivo y sugerencias de lectura 
         
@@ -63,9 +68,21 @@ Requerimiento No Funcional | RNF-NNN | RNF-001
 ## 1.4  Alcance del producto
 
 La Plataforma de Inscripción a Cursos Universitarios permitirá a los estudiantes inscribirse de manera digital en los cursos ofrecidos por la universidad.
-El sistema ofrecerá funciones de consulta de horarios, disponibilidad de cupos, gestión de docentes y administración de cursos.
-Además, integrará un módulo de pagos en línea para los cursos de extensión, generando comprobantes y facturas electrónicas.
-Los principales objetivos del software son:
-•	Reducir el tiempo de los procesos administrativos.
+El sistema ofrecerá funciones de consulta de horarios, revisión de disponibilidad de cupos, gestión de docentes y administración de cursos.
+También integrará un módulo de pagos en línea para los cursos de extensión, generando comprobantes y facturas electrónicas.
 
-## 1.5  enlaces    word     
+Los principales objetivos del software son:
+• Reducir el tiempo de los procesos administrativos
+• Minimizar errores en las inscripciones
+• Facilitar el acceso a la información académica
+• Automatizar la gestión académica para mejorar la eficiencia institucional
+
+## 1.5  enlaces
+
+| Nombre de la Página / Estándar                                  | Enlace (Formato de URL)                                      |
+|-----------------------------------------------------------------|--------------------------------------------------------------|
+| IEEE Std 830-1998 (Software Requirements Specifications)        | https://standards.ieee.org/standard/830-1998.html            |
+| ISO/IEC/IEEE 29148:2018 (Requirements Engineering)              | https://www.iso.org/standard/72089.html                      |
+| ISO/IEC 25010:2011 (Modelo de Calidad de Software)              | https://www.iso.org/standard/35733.html                      |
+| Object Management Group (OMG) UML (Referencia de Modelado)      | https://www.omg.org/spec/UML/                                |
+   
