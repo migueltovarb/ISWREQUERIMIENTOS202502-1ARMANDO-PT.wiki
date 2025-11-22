@@ -77,3 +77,59 @@ A continuación, se describen las clases de usuarios que se anticipa utilizarán
 Docentes se consideran una clase secundaria con requerimientos específicos y menos críticos para el funcionamiento general.
 Cada clase de usuario tendrá una interfaz personalizada según su rol y nivel de acceso.
 
+
+## 2.4 Ambiente de Operación
+
+
+El sistema funcionará como una plataforma virtual para la inscripción de cursos universitarios y operará dentro del siguiente entorno tecnológico:
+
+
+### Infraestructura tecnológica
+
+
+* Computadores de escritorio y portátiles utilizados por estudiantes, docentes y personal administrativo.
+
+Dispositivos móviles como teléfonos y tabletas utilizados por los estudiantes para consultar horarios, cupos y realizar inscripciones.
+
+Servidores institucionales encargados de almacenar cursos, horarios, información académica y registros de pago.
+
+Conectividad
+
+Conexión a Internet estable para garantizar el acceso desde cualquier lugar.
+
+Sincronización en tiempo real entre la base de datos académica y las operaciones de inscripción, asignación de cupos y pagos.
+
+Interacción con hardware
+
+Equipos administrativos del área académica para gestión de cursos y profesores.
+
+No requiere dispositivos físicos especializados salvo lo tradicional en oficinas (impresoras para reportes o certificados si se necesitan).
+
+Condiciones ambientales
+
+Uso en entornos administrativos de la universidad y en espacios personales de los estudiantes.
+
+Funcionamiento continuo bajo condiciones estándar de temperatura e iluminación.
+
+Software operativo
+
+Plataforma accesible por navegadores modernos.
+
+Aplicación móvil para acceso rápido a horarios, cupos e inscripciones.
+
+Integración con un servicio de correo electrónico para enviar confirmaciones automáticas.
+
+Integración con pasarelas de pago en línea para los cursos de extensión.
+
+Guía de uso
+
+Instrucciones sobre registro, inicio de sesión, búsqueda de cursos y selección de horarios.
+
+Pasos para inscribirse y verificar cupos disponibles en tiempo real.
+
+Indicaciones para realizar pagos en línea cuando el curso lo requiera.
+
+Pasos para recibir y revisar la confirmación enviada al correo institucional o personal.
+
+
+
