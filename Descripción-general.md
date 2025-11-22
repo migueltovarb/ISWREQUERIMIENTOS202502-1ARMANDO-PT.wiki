@@ -8,13 +8,13 @@ El objetivo principal del sistema es reducir el tiempo de los procesos administr
 
 Diagrama de contexto:
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/28570182-73fe-4ffd-915d-0386aef88e85" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/28570182-73fe-4ffd-915d-0386aef88e85" />
 
 ## 2.2 Funciones del producto
 
 Diagrama de clases UML:
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/82c16dfa-fcd9-4be8-bc1c-8e8ef59bb2fb" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/82c16dfa-fcd9-4be8-bc1c-8e8ef59bb2fb" />
 
 
 ## 2.3 Características de los usuarios
