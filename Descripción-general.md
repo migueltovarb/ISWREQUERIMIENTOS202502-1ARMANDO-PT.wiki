@@ -8,4 +8,4 @@ El objetivo principal del sistema es reducir el tiempo de los procesos administr
 
 Diagrama de contexto:
 
-<img width="1400" height="900" alt="image" src="https://github.com/user-attachments/assets/28570182-73fe-4ffd-915d-0386aef88e85" />
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/28570182-73fe-4ffd-915d-0386aef88e85" />
