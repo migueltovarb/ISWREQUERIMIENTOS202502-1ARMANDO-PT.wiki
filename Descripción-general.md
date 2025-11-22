@@ -20,7 +20,9 @@ Diagrama de clases UML:
 ## 2.3 Características de los usuarios
 
 A continuación, se describen las clases de usuarios que se anticipa utilizarán este producto. Cada clase se diferencia por la frecuencia de uso, el nivel de privilegios de acceso y el conjunto de funciones del sistema que emplean.
-1. Estudiantes
+
+# 1. Estudiantes
+
 •	Frecuencia de uso: Alta (especialmente durante los periodos de inscripción).
 •	Funciones utilizadas: Consulta de cursos, inscripción, pago de matrícula y verificación de confirmación.
 •	Nivel técnico: Básico; los usuarios deben poder navegar por interfaces web y realizar operaciones comunes en línea.
@@ -28,7 +30,7 @@ A continuación, se describen las clases de usuarios que se anticipa utilizarán
 •	Nivel educativo: Estudiantes universitarios.
 •	Experiencia: Variable, dependiendo de su familiaridad con plataformas académicas.
 •	Descripción: Es la clase de usuario más importante del sistema, ya que la plataforma está diseñada principalmente para facilitar el proceso de inscripción y consulta académica.
-2. Administradores Académicos
+### 2. Administradores Académicos
 •	Frecuencia de uso: Media a alta (principalmente antes y durante el inicio de los periodos académicos).
 •	Funciones utilizadas: Creación, edición y eliminación de cursos; gestión de docentes, horarios y cupos; generación de reportes académicos y financieros.
 •	Nivel técnico: Intermedio a alto; los usuarios deben conocer el sistema de gestión académica.
